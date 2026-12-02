@@ -323,7 +323,7 @@ function checkPublicRoute(){
   if(!pgId&&!rvBr)return false;
   document.documentElement.lang=S.lang;document.documentElement.dir=S.lang==='ar'?'rtl':'ltr';
   const lbox=document.querySelector('.lbox');if(lbox)lbox.style.display='flex';
-  gid('aLogo').src=S.logo||DLOGO;gid('hEmp').textContent='دوبامين';gid('hClk').textContent=dtStr();
+  gid('aLogo').src=S.logo||DLOGO;gid('hEmp').textContent='';gid('hClk').textContent=dtStr();
   gid('hCtrl').innerHTML=`<button class="hb" onclick="tLang()">${L('English','العربية')}</button>`;
   gid('mNav').innerHTML='';gid('mDock').innerHTML='';gid('alrt').innerHTML='';
   if(pgId){
