@@ -417,7 +417,7 @@ function ren(){
   const lbox=document.querySelector('.lbox');
   if(lbox)lbox.style.display=(S.cu&&isBrOnly)?'none':'flex';
   gid('aLogo').src=S.logo||DLOGO;
-  gid('hEmp').textContent=S.cu?(isBrOnly?(bi(S.cu,'b')||bi(S.cu,'name')):`${bi(S.cu,'name')} — ${bi(S.cu,'job')||bi(S.cu,'b')}`):'دوبامين';
+  gid('hEmp').textContent=S.cu?(isBrOnly?(bi(S.cu,'b')||bi(S.cu,'name')):`${bi(S.cu,'name')} — ${bi(S.cu,'job')||bi(S.cu,'b')}`):'Dopeamine';
   gid('hClk').textContent=dtStr();setAppleIcon();
   const hc=gid('hCtrl');
   if(!S.cu){hc.innerHTML=`<button class="hb" onclick="tLang()">${L('English','العربية')}</button>`;gid('mNav').innerHTML='';gid('mDock').innerHTML='';rAlrt();gid('app').innerHTML=rLogin();return;}
